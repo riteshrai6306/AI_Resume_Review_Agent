@@ -1,0 +1,25 @@
+# backend
+backend/.env
+backend/venv/
+backend/**/__pycache__/
+backend/*.db
+
+# root env
+.env
+
+# python
+*.pyc
+__pycache__/
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+
+# general
+.DS_Store
+*.log
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
